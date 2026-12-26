@@ -1,0 +1,8 @@
+Duskhaven: Oath of the Damned
+Copyright (c) 2026 the author of Duskhaven. All rights reserved.
+
+You may download, install and play the game for free, and open a world for your friends.
+You may not copy, publish, sell or change its code, art, music, texts or designs, or use them in another work, without written permission.
+The game comes as it is, without any warranty.
+
+Parts made by others keep their own licences: three.js (MIT, js/three.LICENSE.txt), the fonts, and Electron and Chromium in the installed game.
